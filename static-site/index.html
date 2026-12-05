@@ -8,114 +8,165 @@
     <link rel="apple-touch-icon" href="../public/apple-touch-icon.png" />
     <link rel="stylesheet" href="./style.css" />
     <script type="module" src="./main.js"></script>
-    <title>ICER Chapecó</title>
+    <title>Casa de Oração - ICER</title>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Saltar para o conteúdo</a>
     <header class="site-header">
-      <div class="wordmark"><span>Casa de Oração</span></div>
+      <div class="wordmark"><img src="../public/logo-default.webp" width="48" height="48" alt="" /><span>Casa de Oração - Igreja Cristã Evangélica Reformada</span></div>
       <nav class="navigation" aria-label="Seções do site">
         <div class="nav-links">
           <a href="#inicio" data-route="inicio">Início</a>
           <a href="#cultos" data-route="cultos">Cultos</a>
-          <a href="#galeria" data-route="galeria">Galeria</a>
-          <a href="#historia" data-route="historia">História</a>
-          <a href="#contato" data-route="contato">Fale conosco</a>
+          <a href="#galeria-apps" data-route="galeria-apps">Galeria e Apps</a>
+          <div class="history-nav">
+            <button class="history-menu-toggle" type="button" data-route="historia" aria-expanded="false" aria-controls="history-options"><span>História</span><span aria-hidden="true">▾</span></button>
+            <div class="history-menu" id="history-options" hidden>
+              <button type="button" class="history-menu-unavailable" disabled>Nossa História <span class="history-menu-badge">Em breve</span></button>
+              <a href="#movimento-dos-irmaos">Movimento dos Irmãos</a>
+            </div>
+          </div>
         </div>
-        <button class="theme-toggle" type="button" aria-label="Ativar tema claro" title="Alternar tema">☼</button>
       </nav>
     </header>
 
     <main id="main-content" tabindex="-1">
       <div class="page" data-page="inicio">
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-content">
-            <h1 id="hero-title">Igreja Cristã<br />Evangélica Reformada</h1>
-          </div>
-        </section>
-        <section class="section about">
-          <div class="container about-grid">
+        <section class="section about" id="sobre" aria-labelledby="sobre-title">
+          <div class="container">
+            <div class="about-heading">
+              <h1 id="sobre-title">Sobre nós</h1>
+              <button class="hero-photo" type="button" data-slideshow="capa" data-viewer-label="Foto ampliada da comunidade" aria-label="Ampliar foto da comunidade" aria-haspopup="dialog">
+                <img class="slideshow-image is-visible" src="../public/images/igreja/capa-home.jpeg" alt="Comunidade da igreja reunida" />
+                <span class="image-zoom" aria-hidden="true">⤢ Ampliar</span>
+              </button>
+              <div class="about-actions">
+                <a class="button button-primary" href="#cultos">Horários dos cultos <span aria-hidden="true">→</span></a>
+                <a class="button button-secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Hermes%20da%20Fonseca%2C%201559%20%E2%80%94%20Bela%20Vista%2C%20Chapec%C3%B3%20-%20SC">Como chegar <span aria-hidden="true">↗</span></a>
+              </div>
+              <p class="about-note">Domingos · 9h e 19h</p>
+            </div>
             <div class="about-copy">
-              <p class="eyebrow">Sobre nós</p>
-              <h2>Bem-vindo!</h2>
               <p>Somos uma família comprometida com a pregação do evangelho de Jesus Cristo, reconhecendo Cristo como o centro de tudo o que somos e fazemos. Cremos que somente Ele é o Senhor da Igreja e o único Salvador, e que, por graça e misericórdia, Deus nos resgatou de nossa condição pecaminosa e nos deu nova vida. Vivemos firmados nas Escrituras, confiando que a salvação é recebida somente pela fé em Cristo, para a glória de Deus.</p>
               <p>Desejamos ser uma comunidade transformada pelo evangelho, guiada pelo Espírito Santo e comprometida em viver em comunhão, santidade e amor ao próximo, refletindo o caráter de Cristo em nossas atitudes. Nosso propósito é crescer espiritualmente com qualidade, maturidade e quantidade, permanecendo fiéis à Palavra de Deus e anunciando a verdade do evangelho para que somente Deus seja exaltado em tudo.</p>
             </div>
-            <blockquote class="verse">
-              <span class="verse-heart" aria-hidden="true">♡</span>
-              <p>“Porque Deus amou o mundo de tal maneira que deu seu Filho unigênito, para que todo aquele que nele crê, não pereça mas tenha a vida eterna”</p>
-              <cite>— João 3:16</cite>
-            </blockquote>
           </div>
         </section>
-      <section class="section" id="cultos" aria-labelledby="cultos-title">
+        <section class="section" id="contato" aria-labelledby="contato-title">
+          <div class="container">
+            <div class="page-heading">
+              <h2 id="contato-title">Contato</h2>
+              <p>Entre em contato ou venha nos visitar.</p>
+            </div>
+            <div class="contact-grid">
+              <a class="contact-card" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Hermes%20da%20Fonseca%2C%201559%20%E2%80%94%20Bela%20Vista%2C%20Chapec%C3%B3%20-%20SC"><span class="contact-icon" aria-hidden="true"><img src="../public/images/contato/google-maps.svg" width="24" height="24" alt="" /></span><strong>Endereço</strong><small>Rua Hermes da Fonseca, 1559 — Bela Vista, Chapecó - SC</small></a>
+              <a class="contact-card" href="https://wa.me/554999527840"><span class="contact-icon" aria-hidden="true"><img src="../public/images/contato/whatsapp.svg" width="24" height="24" alt="" /></span><strong>WhatsApp</strong><small>(49) 9952-7840</small></a>
+              <a class="contact-card" href="https://www.instagram.com/icerchapeco"><span class="contact-icon" aria-hidden="true"><img src="../public/images/contato/instagram.svg" width="24" height="24" alt="" /></span><strong>Instagram</strong><small>@icerchapeco</small></a>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="page section" data-page="cultos" aria-labelledby="cultos-title" hidden>
         <div class="container">
           <div class="page-heading centered">
-            <p class="eyebrow">Cultos</p>
-            <h2 id="cultos-title">Horários</h2>
+            <h1 id="cultos-title">Cultos</h1>
             <p>Todos os encontros da semana.</p>
           </div>
-          <div class="services-grid">
-            <article class="service-card featured">
-              <p class="eyebrow">Culto</p>
-              <h3>Culto Dominical</h3>
-              <p class="time">Domingos - 9h e 19h</p>
-              <p>Rua Hermes da Fonseca, 1559 — Bela Vista, Chapecó - SC</p>
-              <p>Tempo onde estudamos a palavra de Deus de forma expositiva. Venha estudar a palavra de Deus conosco.</p>
-              <a class="outline-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Hermes%20da%20Fonseca%2C%201559%20%E2%80%94%20Bela%20Vista%2C%20Chapec%C3%B3%20-%20SC">Como chegar ↗</a>
+          <section class="services-section" aria-labelledby="principais-title">
+          <h2 id="principais-title">Principais encontros</h2>
+          <div class="services-grid services-grid--primary">
+            <article class="service-card">
+              <button class="service-photo" type="button" data-slideshow="dominical" data-viewer-label="Foto ampliada: Culto Dominical" aria-label="Ampliar foto: Culto Dominical" aria-haspopup="dialog"><img class="slideshow-image is-visible" src="../public/images/igreja/file-588.webp" alt="" aria-hidden="true" loading="lazy" /><span class="image-zoom" aria-hidden="true">⤢ Ampliar</span></button>
+              <div class="service-body">
+                <h3>Culto Dominical</h3>
+                <p class="time">Domingos - 9h e 19h</p>
+                <p>Tempo onde estudamos a palavra de Deus de forma expositiva. Venha estudar a palavra de Deus conosco.</p>
+              </div>
             </article>
-            <article class="service-card"><p class="eyebrow">Oração</p><h3>Reunião de oração</h3><p class="time">Quarta — 19h45</p></article>
-            <article class="service-card"><p class="eyebrow">Mulheres</p><h3>Encontro feminino</h3><p class="time">Segundo sábado de cada mês</p></article>
-            <article class="service-card"><p class="eyebrow">Homens</p><h3>Reunião de homens</h3><p class="time">Terceiro sábado de cada mês</p></article>
-            <article class="service-card"><p class="eyebrow">Casais</p><h3>Encontro de casais</h3><p class="time">Último sábado de cada mês</p></article>
-            <article class="service-card"><p class="eyebrow">Encontro</p><h3>Estudos Evangelísticos</h3><p class="time">Quintas e sextas - 19h30</p></article>
-            <article class="service-card"><p class="eyebrow">Encontro</p><h3>Clube Bíblico</h3><p class="time">Sábados - 14h</p></article>
-            <article class="service-card"><p class="eyebrow">Encontro</p><h3>Batismos</h3></article>
+            <article class="service-card"><button class="service-photo" type="button" data-slideshow="oracao" data-viewer-label="Foto ampliada: Reunião de oração" aria-label="Ampliar foto: Reunião de oração" aria-haspopup="dialog"><img class="slideshow-image is-visible" src="../public/images/igreja/file-486.webp" alt="" aria-hidden="true" loading="lazy" /><span class="image-zoom" aria-hidden="true">⤢ Ampliar</span></button><div class="service-body"><h3>Reunião de oração</h3><p class="time">Quarta — 19h45</p><p>Um momento para orar sem cessar e interceder uns pelos outros, apresentando nossas necessidades diante de Deus.</p></div></article>
+          </div>
+          </section>
+          <section class="services-section" aria-labelledby="demais-title">
+          <h2 id="demais-title">Demais eventos</h2>
+          <div class="services-grid">
+            <article class="service-card"><button class="service-photo" type="button" data-slideshow="feminino" data-viewer-label="Foto ampliada: Encontro feminino" aria-label="Ampliar foto: Encontro feminino" aria-haspopup="dialog"><img class="slideshow-image is-visible" src="../public/images/igreja/file-141.webp" alt="" aria-hidden="true" loading="lazy" /><span class="image-zoom" aria-hidden="true">⤢ Ampliar</span></button><div class="service-body"><h3>Encontro feminino</h3><p class="time">Segundo sábado de cada mês</p><p>Um encontro para mulheres compartilharem a fé e fortalecerem a comunhão.</p></div></article>
+            <article class="service-card"><button class="service-photo" type="button" data-slideshow="homens" data-viewer-label="Foto ampliada: Reunião de homens" aria-label="Ampliar foto: Reunião de homens" aria-haspopup="dialog"><img class="slideshow-image is-visible" src="../public/images/igreja/file-143.webp" alt="" aria-hidden="true" loading="lazy" /><span class="image-zoom" aria-hidden="true">⤢ Ampliar</span></button><div class="service-body"><h3>Reunião de homens</h3><p class="time">Terceiro sábado de cada mês</p><p>Um momento de comunhão e edificação entre os homens da comunidade.</p></div></article>
+            <article class="service-card"><button class="service-photo" type="button" data-slideshow="casais" data-viewer-label="Foto ampliada: Encontro de casais" aria-label="Ampliar foto: Encontro de casais" aria-haspopup="dialog"><img class="slideshow-image is-visible" src="../public/images/igreja/file-609.webp" alt="" aria-hidden="true" loading="lazy" /><span class="image-zoom" aria-hidden="true">⤢ Ampliar</span></button><div class="service-body"><h3>Encontro de casais</h3><p class="time">Último sábado de cada mês</p><p>Um tempo de comunhão e encorajamento para os casais.</p></div></article>
+            <article class="service-card"><button class="service-photo" type="button" data-slideshow="estudos" data-viewer-label="Foto ampliada: Estudos Evangelísticos" aria-label="Ampliar foto: Estudos Evangelísticos" aria-haspopup="dialog"><img class="slideshow-image is-visible" src="../public/images/igreja/file-608.webp" alt="" aria-hidden="true" loading="lazy" /><span class="image-zoom" aria-hidden="true">⤢ Ampliar</span></button><div class="service-body"><h3>Estudos Evangelísticos</h3><p class="time">Quintas e sextas - 19h30</p><p>Um espaço para conhecer e refletir sobre a mensagem do evangelho.</p></div></article>
+            <article class="service-card"><button class="service-photo" type="button" data-slideshow="clube" data-viewer-label="Foto ampliada: Clube Bíblico" aria-label="Ampliar foto: Clube Bíblico" aria-haspopup="dialog"><img class="slideshow-image is-visible" src="../public/images/igreja/file-589.webp" alt="" aria-hidden="true" loading="lazy" /><span class="image-zoom" aria-hidden="true">⤢ Ampliar</span></button><div class="service-body"><h3>Clube Bíblico</h3><p class="time">Sábados - 14h</p><p>Um momento para conhecer e aprender mais sobre a Palavra de Deus.</p></div></article>
+            <article class="service-card"><button class="service-photo" type="button" data-slideshow="batismos" data-viewer-label="Foto ampliada: Batismos" aria-label="Ampliar foto: Batismos" aria-haspopup="dialog"><img class="slideshow-image is-visible" src="../public/images/igreja/inline-cb1466b64f92356a.webp" alt="" aria-hidden="true" loading="lazy" /><span class="image-zoom" aria-hidden="true">⤢ Ampliar</span></button><div class="service-body"><h3>Batismos</h3><p class="time">Uma vez ao ano</p><p>Uma celebração de fé e testemunho público da nova vida em Cristo.</p></div></article>
+          </div>
+          </section>
+        </div>
+      </section>
+
+      <div class="page media-page" data-page="galeria-apps" hidden>
+      <h1 class="sr-only">Galeria e Apps</h1>
+      <section class="section" id="galeria" aria-labelledby="galeria-title">
+        <div class="container">
+          <div class="page-heading">
+            <h2 id="galeria-title">Galeria</h2>
+            <p>Acesse as fotos e mídias da nossa igreja no Google Drive.</p>
+          </div>
+          <div class="gallery-panel">
+            <div class="gallery-mosaic" aria-hidden="true">
+              <img src="../public/images/igreja/file-588.webp" alt="" loading="lazy" />
+              <img src="../public/images/igreja/file-486.webp" alt="" loading="lazy" />
+              <img src="../public/images/igreja/file-141.webp" alt="" loading="lazy" />
+              <img src="../public/images/igreja/file-143.webp" alt="" loading="lazy" />
+              <img src="../public/images/igreja/file-609.webp" alt="" loading="lazy" />
+              <img src="../public/images/igreja/file-589.webp" alt="" loading="lazy" />
+            </div>
+            <a class="gallery-button" href="https://drive.google.com/drive/folders/1J5NtiEapbZmFpfbTDnBJloiY0xhyo0qe?usp=sharing" target="_blank" rel="noopener noreferrer">Acessar mídias da igreja <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
           </div>
         </div>
       </section>
 
-      <section class="section" id="contato" aria-labelledby="contato-title">
+      <section class="section" id="apps" aria-labelledby="apps-title">
         <div class="container">
-          <div class="page-heading"><p class="eyebrow">Contato</p><h2 id="contato-title">Fale conosco</h2><p>Somos uma família comprometida com a pregação do evangelho de Jesus Cristo.</p></div>
-          <div class="contact-grid">
-            <a class="contact-card" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Hermes%20da%20Fonseca%2C%201559%20%E2%80%94%20Bela%20Vista%2C%20Chapec%C3%B3%20-%20SC"><span aria-hidden="true">⌖</span><strong>Endereço</strong><small>Rua Hermes da Fonseca, 1559 — Bela Vista, Chapecó - SC</small></a>
-            <a class="contact-card" href="tel:+554999527840"><span aria-hidden="true">☎</span><strong>Telefone</strong><small>(49) 9952-7840</small></a>
-            <a class="contact-card" href="mailto:icerchap@gmail.com"><span aria-hidden="true">✉</span><strong>E-mail</strong><small>icerchap@gmail.com</small></a>
-            <a class="contact-card" href="https://www.instagram.com/icerchapeco"><span aria-hidden="true">◎</span><strong>Instagram</strong><small>@icerchapeco</small></a>
+          <div class="page-heading">
+            <h2 id="apps-title">Apps</h2>
+            <p>Materiais e links úteis da comunidade.</p>
+          </div>
+          <div class="apps-grid">
+            <article class="app-card">
+              <span class="app-icon"><img src="../public/coletanea-icon.jpeg" width="40" height="40" alt="" /></span>
+              <div class="app-info"><h3>Coletânea de Louvor</h3><p>Uma coletânea de músicas cristãs para consultar no celular ou no computador.</p></div>
+              <a class="app-action" href="https://asafebernardo.github.io/coletaneaMusicas/" target="_blank" rel="noopener noreferrer" aria-label="Acessar Coletânea de Louvor (abre em nova aba)">↗ <span>Acessar</span></a>
+            </article>
+            <article class="app-card">
+              <span class="app-icon"><img src="../public/images/apps/biblia-strong.png" width="40" height="40" alt="" /></span>
+              <div class="app-info"><h3>Bíblia Aletos Strong</h3><p>Leia e estude a Bíblia com referências Strong e acesso aos significados em hebraico e grego.</p></div>
+              <a class="app-action" href="https://play.google.com/store/apps/details?id=com.labmcs.freebibliastrong" target="_blank" rel="noopener noreferrer" aria-label="Acessar Bíblia Aletos Strong (abre em nova aba)">↗ <span>Acessar</span></a>
+            </article>
+            <article class="app-card">
+              <span class="app-icon"><img src="../public/images/apps/app-hinos-canticos.png" width="40" height="40" alt="" /></span>
+              <div class="app-info"><h3>Hinos &amp; Cânticos</h3><p>Consulte os hinos e cânticos do hinário, com busca e opção de salvar para usar sem internet.</p></div>
+              <a class="app-action" href="https://play.google.com/store/apps/details?id=br.com.ace.hc" target="_blank" rel="noopener noreferrer" aria-label="Acessar Hinos &amp; Cânticos (abre em nova aba)">↗ <span>Acessar</span></a>
+            </article>
           </div>
         </div>
       </section>
       </div>
 
-      <section class="page section" data-page="galeria" aria-labelledby="galeria-title" hidden>
+      <section class="page section history-page" data-page="historia" aria-labelledby="historia-title" hidden>
         <div class="container">
-          <div class="page-heading">
-            <p class="eyebrow">Galeria</p>
-            <h1 id="galeria-title">Galeria</h1>
-            <p>Acesse as fotos e mídias da nossa igreja no Google Drive.</p>
-          </div>
-          <a class="gallery-button" href="https://drive.google.com/drive/folders/1J5NtiEapbZmFpfbTDnBJloiY0xhyo0qe?usp=sharing" target="_blank" rel="noopener noreferrer">Acessar mídias da igreja <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
-        </div>
-      </section>
-
-      <section class="page section" data-page="historia" aria-labelledby="historia-title" hidden>
-        <div class="container">
-          <div class="page-heading"><p class="eyebrow">História</p><h1 id="historia-title">Movimento dos Irmãos</h1><p>Conheça os acontecimentos que marcaram o movimento.</p></div>
-          <div class="timeline" id="timeline"></div>
-          <p class="credits"><a id="history-credits" href="#" target="_blank" rel="noopener noreferrer">Créditos das imagens históricas</a></p>
+          <div class="page-heading history-page-title"><h1 id="historia-title">História</h1></div>
+          <section id="painel-nossa-historia" aria-labelledby="nossa-historia-title" hidden>
+            <div class="history-coming-soon"><h2 id="nossa-historia-title">Nossa História</h2><p>Em breve, compartilharemos aqui a história da nossa comunidade.</p></div>
+          </section>
+          <section id="painel-movimento" aria-labelledby="movimento-title">
+            <div class="page-heading history-heading"><h2 id="movimento-title">Movimento dos Irmãos</h2><p>Uma caminhada de fé, comunhão e missão: conheça os acontecimentos que marcaram o movimento, de suas origens até os dias de hoje.</p></div>
+            <div class="history-timeline-heading"><h3>Linha do tempo</h3><p>Explore cada acontecimento para conhecer mais sobre essa trajetória.</p></div>
+            <div class="timeline" id="timeline" aria-label="Linha do tempo do Movimento dos Irmãos"></div>
+            <p class="credits"><a id="history-credits" href="#" target="_blank" rel="noopener noreferrer">Créditos das imagens históricas</a></p>
+          </section>
         </div>
       </section>
     </main>
-    <footer class="footer">
-      <nav aria-label="Contato">
-        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Hermes%20da%20Fonseca%2C%201559%20%E2%80%94%20Bela%20Vista%2C%20Chapec%C3%B3%20-%20SC">Rua Hermes da Fonseca, 1559 — Bela Vista, Chapecó - SC</a>
-        <span>·</span><a href="tel:+554999527840">(49) 9952-7840</a>
-        <span>·</span><a href="mailto:icerchap@gmail.com">icerchap@gmail.com</a>
-        <span>·</span><a href="https://www.instagram.com/icerchapeco">Instagram</a>
-      </nav>
-      <p>© ICER Chapecó. Todos os direitos reservados.</p>
-    </footer>
-    <a class="collection-link" href="https://asafebernardo.github.io/coletaneaMusicas/"><img src="../public/logo-default.webp" width="40" height="40" alt="" /> Coletânea de Louvor</a>
+    <dialog class="image-viewer" aria-label="Foto ampliada da comunidade">
+      <button class="image-viewer-close" type="button" aria-label="Fechar foto ampliada">×</button>
+      <img class="image-viewer-image" alt="Comunidade da igreja reunida" />
+    </dialog>
   </body>
 </html>

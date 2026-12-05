@@ -1,0 +1,76 @@
+{
+  "intervalMs": 4000,
+  "transitionMs": 700,
+  "groups": {
+    "capa": [
+      "capa-home.jpeg"
+    ],
+    "oracao": [
+      "file-486.webp"
+    ],
+    "feminino": [
+      "file-141.webp",
+      "file-142.webp",
+      "file-618.webp",
+      "file-619.webp",
+      "file-620.webp",
+      "file-621.webp"
+    ],
+    "homens": [
+      "file-143.webp",
+      "file-144.webp"
+    ],
+    "casais": [
+      "file-609.webp",
+      "file-614.webp",
+      "file-610.webp",
+      "file-611.webp",
+      "file-616.webp",
+      "file-615.webp",
+      "file-612.webp",
+      "inline-d21e27b2f98b28ca.webp"
+    ],
+    "dominical": [
+      "file-588.webp",
+      "file-624.webp",
+      "file-625.webp",
+      "inline-b5aaddde12ca3715.webp",
+      "file-622.webp"
+    ],
+    "estudos": [
+      "file-608.webp",
+      "file-605.webp",
+      "file-606.webp",
+      "file-607.webp",
+      "file-602.webp",
+      "file-604.webp",
+      "file-603.webp",
+      "file-1043.webp",
+      "file-1044.webp",
+      "file-1045.webp",
+      "file-1047.webp",
+      "file-1046.webp",
+      "file-1048.webp",
+      "file-1049.webp"
+    ],
+    "clube": [
+      "file-589.webp",
+      "file-592.webp",
+      "file-593.webp",
+      "file-591.webp",
+      "file-590.webp",
+      "file-627.webp"
+    ],
+    "batismos": [
+      "inline-cb1466b64f92356a.webp",
+      "file-600.webp",
+      "inline-8a7571b6c65096b8.webp",
+      "file-594.webp",
+      "file-595.webp",
+      "inline-e54da07fbcff9e92.webp",
+      "file-597.webp",
+      "file-601.webp",
+      "file-617.webp"
+    ]
+  }
+}
