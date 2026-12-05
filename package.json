@@ -1,0 +1,17 @@
+{
+  "name": "icer-static",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite.pages.config.js",
+    "build": "vite build --config vite.pages.config.js",
+    "preview": "vite preview --config vite.pages.config.js",
+    "test": "npm run build && playwright test --config playwright.pages.config.mjs",
+    "test:install": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "vite": "^6.1.0"
+  }
+}
